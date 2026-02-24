@@ -36,7 +36,7 @@ const ContactsContextProvider = ({ children }) => {
 
     const provider_values = {
         contactsState,
-        favorite_name: 'Siempre',
+        favorite_name: 'Ganan los que se atreven',
         addMessage //Esto permite que exportemos la función aquí
     }
 

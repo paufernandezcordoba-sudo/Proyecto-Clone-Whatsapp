@@ -2,35 +2,36 @@ const contacts = [
     {
         id: 1,
         name: 'Chuwaka',
-        last_time_connection: 'Hace 2 horas',
+        last_time_connection: '12:25 PM',
+        status: 'Uuuur Aaaargggghhh',
         profile_picture: 'https://media-eze1-1.cdn.whatsapp.net/v/t61.24694-24/554319900_1466763377915507_5419813511984669955_n.jpg?ccb=11-4&oh=01_Q5Aa3wHVdT349xngaeZR-_kczjxkc2vYtprKyTdw5Mz3W-rSQQ&oe=69A73AD2&_nc_sid=5e03e0&_nc_cat=108',
         messages: [
             {
                 id: 1,
                 text: 'Hola Joaco, venís a almorzar?',
                 send_by_me: true, // true si el mensaje fue enviado por mi, false si el mensaje fue enviado por el contacto
-                created_at: '2024-06-01T12:00:00Z',
+                created_at: '2024-06-01T12:05:00Z',
                 is_read: true
             },
             {
                 id: 2,
                 text: 'Hola, ma. Llego tarde de la facultad, no creo que alcance a llegar para el almuerzo',
-                send_by_me: false,
                 created_at: '2024-06-01T12:05:00Z',
+                send_by_me: false,
                 is_read: false
             },
             {
                 id: 3,
                 text: 'Oka, te dejo un plato en la heladera entonces',
                 send_by_me: true, // true si el mensaje fue enviado por mi, false si el mensaje fue enviado por el contacto
-                created_at: '2024-06-01T12:06:00Z',
+                created_at: '2024-06-01T12:05:00Z',
                 is_read: true
             },
             {
                 id: 4,
                 text: 'Dale, gracias! Después lavo los platos',
+                created_at: '2024-06-01T12:05:00Z',
                 send_by_me: false,
-                created_at: '2024-06-01T12:07:00Z',
                 is_read: false
             }
         ]
@@ -39,6 +40,7 @@ const contacts = [
         id: 2,
         name: 'Marcela',
         last_time_connection: 'Hace 3 horas',
+        status: 'En clase de cerámica',
         profile_picture: 'https://media-eze1-1.cdn.whatsapp.net/v/t61.24694-24/584285139_1362926308870772_6139413910314663675_n.jpg?ccb=11-4&oh=01_Q5Aa3wF2joNVXbeb6gQ1BgIMf7eLf-DqeOCE78P2GwnnX_AqeQ&oe=69A74687&_nc_sid=5e03e0&_nc_cat=105',
         messages: [
             {
@@ -60,7 +62,8 @@ const contacts = [
     {
         id: 3,
         name: 'Martín',
-        last_time_connection: 'Hace 2 horas',
+        last_time_connection: '03:45 PM',
+        status: 'Ocupado - meet',
         profile_picture: 'https://media.licdn.com/dms/image/v2/D4D03AQFn-dTV0DaG9w/profile-displayphoto-scale_200_200/B4DZxIdJ1uHAAY-/0/1770742133898?e=1773273600&v=beta&t=5CDCpDrtsY8ib2yHvQY8_np6Y5zAbYZiCR0WcSyoqpo',
         messages: [
             {
@@ -94,5 +97,6 @@ const contacts = [
         ]
     }
 ]
+
 
 export default contacts

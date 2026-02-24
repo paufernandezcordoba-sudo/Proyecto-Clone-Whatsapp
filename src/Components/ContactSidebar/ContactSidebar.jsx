@@ -11,10 +11,16 @@ export default function ContactSidebar() {
             {/* Cabecera del Sidebar estilo WhatsApp */}
             <header className="sidebar-header">
                 <div className="user-profile">
-                    <img src="https://media.licdn.com/dms/image/v2/D4D03AQG-I4ZDlhvqrw/profile-displayphoto-crop_800_800/B4DZwf_6TOJQAI-/0/1770063377562?e=1773273600&v=beta&t=fYPJKiG1Q7xVF9flxJAoW7x48baUl73k7d0Sdnt8q5E" alt="Yo" className="contact-avatar" />
-                    <h2>Pau</h2>
+                    <img
+                        src="https://media.licdn.com/dms/image/v2/D4D03AQG-I4ZDlhvqrw/profile-displayphoto-crop_800_800/B4DZwf_6TOJQAI-/0/1770063377562?e=1773273600&v=beta&t=fYPJKiG1Q7xVF9flxJAoW7x48baUl73k7d0Sdnt8q5E"
+                        alt="Yo"
+                        className="contact-avatar"
+                    />
+                    <div className="user-info-text"> {/* contenedor para los textos */}
+                        <h2>Pau</h2>
+                        <p className="favorite-text">{favorite_name}</p>
+                    </div>
                 </div>
-                <p className="favorite-text">Sonreir: {favorite_name}</p>
             </header>
 
             <div className="contacts-list">
